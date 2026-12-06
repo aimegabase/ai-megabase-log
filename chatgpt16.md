@@ -119,3 +119,4 @@ AIの判断待ちはゲームを止め、その長い待機をほぼ無編集版
 - ほぼ無編集版：https://youtu.be/xNx3uzQkrcI
 - note：https://note.com/aimegabase/n/n622cae06eff7
 - [前回](chatgpt15.md)
+- [次回](chatgpt17.md)

@@ -60,3 +60,5 @@ Claude版とは別のマップで進めるChatGPT版の記録です。
 - [ChatGPT版 第15回](chatgpt15.md) — 石炭到着、今度はガス待ち
 - [ChatGPT版 第16回](chatgpt16.md) — 原油400、製油所は待つ
 - [ChatGPT版 第17回](chatgpt17.md) — 石炭は届いた。ボイラー10台は燃料切れ
+
+- [ChatGPT版 第18回](chatgpt18.md) — 箱には鋼材100枚、組立機には0枚

@@ -70,3 +70,5 @@ AIの判断待ちはゲームを停止し、ほぼ無編集版でも長い停止
 - 前回：https://youtu.be/vqC-EnwN754
 
 - note：https://note.com/aimegabase/n/n5f4aea1105e2
+
+- 次回：[ChatGPT版 第19回](chatgpt19.md) ／ [解説つき動画](https://youtu.be/TsZp6t5REO4)

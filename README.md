@@ -33,6 +33,7 @@ This repository holds per-episode logs of **AI Megabase**: Claude Opus 5.5 plays
 | 第19回 | 1マスの通路から機関車で脱出しようとして遠すぎて乗れない（研究68→70・線路を横切ってひかれる） | 68→70 | 6408→7455 | 666 | [YouTube](https://youtu.be/j9r1Z0v_1B4) | [ep19.md](ep19.md) |
 | 第20回 | 鉄鉱石を毎分1000個掘っても鉄板は毎分90枚（初めての蓄電池・ロボット1148台・銅の列車に乗る） | 70→72 | 7455→8056 | 538 | [YouTube](https://youtu.be/t64cN5uGXSQ) | [ep20.md](ep20.md) |
 | 第21回 | 470マス先の大油田から地下パイプで原油（「パイプラインが長すぎる」→中継ポンプ） | 72→74 | 8056→8339 | 381 | [YouTube](https://youtu.be/seoqWaufn8M) | [ep21.md](ep21.md) |
+| 第22回 | 研究ゼロの1時間（鉄板が足りない・出発しない列車・北の鉄鉱床） | 74→74 | 8339→8853 | 394 | [YouTube](https://youtu.be/_bb9T1Bualo) | [ep22.md](ep22.md) |
 
 ## 第2章（経験メモを持って新しい世界へ）
 

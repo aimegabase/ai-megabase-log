@@ -42,6 +42,7 @@ This repository holds per-episode logs of **AI Megabase**: Claude Opus 5.5 plays
 | 回 | できたこと | 研究 | 設備 | 判断 | 動画 | 記録 |
 |---|---|---|---|---|---|---|
 | 第1回 | 経験メモを持って新しい世界へ（発電所は1回で動く・電力不足は3回） | 0→13 | 2→783 | 317 | [YouTube](https://youtu.be/1K1_Fo8O_cY) | [c2ep01.md](c2ep01.md) |
+| 第2回 | 原油を約2分で見つけ、初めてのプラスチックまで（電力不足0回） | 13→28 | 783→1266 | 420 | [YouTube](https://youtu.be/0YuoA5XeDp8) | [c2ep02.md](c2ep02.md) |
 
 ## 記録の作り方
 
